@@ -1,0 +1,32 @@
+print("Welcome to the Library Visitor Log")
+name = input("Please enter your name: ")
+grade = input("Please enter your grade/class: ")
+reason = input("Please enter the reason for your visit: ")
+date = input("Enter the date: ") #Extension #1
+file = open("library_log.txt", "a")
+# file.write("Name:"+name+"| Grade:"+grade+" Date|"+date+"| Reason:"+reason+"\n") 
+file.write("-------------------------------" + "\n") #Formatted the output in multiple lines, Extension #3
+file.write(" Name: "+ name + "\n")
+file.write(" Grade:" + grade+ "\n")
+file.write(" Date: " + date + "\n")
+file.write(" Reason: " + reason + "\n")
+file.write("-------------------------------" + "\n")
+file.close() 
+print("Visitor record saved successfully!")
+print("\n") 
+
+#question 2
+print("Welcome to the Reflection Log")
+
+r1 = input("Enter your first reflection: ")
+r2 = input("Enter your second reflection: ")
+r3 = input("Enter your third reflection: ")
+file2 = open("reflection_log.txt", "a")
+file2.write("-----Reflection Entry-----" + "\n")
+file2.write(" Reflection 1: " + r1 + "\n")
+file2.write(" Reflection 2: " + r2 + "\n")
+file2.write(" Reflection 3: " + r3 + "\n")
+file2.write("--------------------------" + "\n")
+file2.write("Total reflections: 3"+"\n")
+file2.close()
+print("Reflection Saved!")

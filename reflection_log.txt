@@ -1,0 +1,13 @@
+
+-----Reflection Entry-----
+ Reflection 1: I like python
+ Reflection 2: This class is very fun
+ Reflection 3: I like building apps
+--------------------------
+Total reflections: 3
+-----Reflection Entry-----
+ Reflection 1: d
+ Reflection 2: d
+ Reflection 3: d
+--------------------------
+Total reflections: 3
